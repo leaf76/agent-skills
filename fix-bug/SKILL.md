@@ -1,6 +1,7 @@
 ---
 name: fix-bug
-description: Use when a user reports incorrect, regressed, flaky, failing, or unexpected software behavior that needs evidence-backed diagnosis and a safe fix.
+description: Diagnose, reproduce, and safely fix reported software bugs with evidence.
+
 ---
 
 # Fix Bug (Root Cause First)

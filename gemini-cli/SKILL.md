@@ -1,6 +1,7 @@
 ---
 name: gemini-cli
-description: Use when a task benefits from local Gemini CLI for text-first analysis, summarization, critique, drafting, rewriting, translation, or structured planning artifacts, especially when the user asks for Gemini CLI directly or wants a second-pass large-context review without changing project files.
+description: Use local Gemini CLI for analysis, critique, drafting, and large reviews.
+
 ---
 
 # Gemini CLI

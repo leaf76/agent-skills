@@ -1,6 +1,7 @@
 ---
 name: rust-programmer
-description: Write, refactor, and debug Rust (.rs) code and Cargo projects using idiomatic patterns, safe error handling, ownership/lifetimes guidance, async/concurrency best practices, and a standard verification routine (fmt/clippy/test). Use when tasks involve Rust source files, Cargo.toml workspaces, Rust API design, or Rust performance/safety reviews.
+description: Write, refactor, and test idiomatic Rust and Cargo projects.
+
 ---
 
 # Rust Programmer

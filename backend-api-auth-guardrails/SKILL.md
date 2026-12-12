@@ -1,6 +1,7 @@
 ---
 name: backend-api-auth-guardrails
-description: Use when backend, API, authentication, authorization, session, token, password, webhook, rate limit, audit log, CORS, CSRF, client error response, OIDC multi-RP browser logout, or front-channel logout work is in scope.
+description: Guardrails for backend APIs, auth, tokens, webhooks, and rate limits.
+
 ---
 
 # Backend API Auth Guardrails

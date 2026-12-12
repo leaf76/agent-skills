@@ -1,6 +1,7 @@
 ---
 name: image-file-reader
-description: Read files and images in automation-friendly way when multimodal parsing is not available. Use for OCR on screenshots, extracting text from PDFs/TXT/JSON/CSV, and returning structured output for downstream processing. Use when you need deterministic, local file inspection instead of model vision.
+description: Extract text and structured data from images and documents via OCR.
+
 ---
 
 # Image and File Reader

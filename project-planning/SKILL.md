@@ -1,6 +1,7 @@
 ---
 name: project-planning
-description: Create a comprehensive project plan (goals, milestones, timeline, risks, resources). Use when starting a new project or planning significant changes.
+description: Create comprehensive project plans with milestones, risks, and timelines.
+
 ---
 
 # Project Planning

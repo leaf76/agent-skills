@@ -1,6 +1,7 @@
 ---
 name: explain
-description: Explain code logic, architecture, and data flow in detail. Use when encountering unfamiliar code, onboarding to a new codebase, debugging complex issues, or understanding system design decisions.
+description: Explain complex code logic, architecture, and system data flows in detail.
+
 allowed-tools: Read, Grep, Glob
 ---
 

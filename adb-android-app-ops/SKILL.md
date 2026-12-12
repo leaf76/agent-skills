@@ -1,6 +1,7 @@
 ---
 name: adb-android-app-ops
-description: "Operate and monitor Android apps/devices via adb (Android Debug Bridge): list/select devices, install/uninstall APKs, start/stop/clear apps, send intents/deep links, simulate input (tap/swipe/text/keyevent), capture screenshots/screen recordings, dump UI hierarchy, and collect diagnostics (logcat crash/ANR, dumpsys meminfo/cpu/activity). Use when a task needs adb commands or repeatable adb automation from the terminal."
+description: Operate and monitor Android devices and apps via ADB CLI.
+
 ---
 
 # Adb Android App Ops

@@ -1,6 +1,7 @@
 ---
 name: optimize
-description: Analyze code for performance issues and suggest optimizations using measurement-first, evidence-based review. Targets API P95 < 200ms, DB queries < 100ms, and meaningful user-perceived improvements.
+description: Profile and optimize performance for API latency and database queries.
+
 allowed-tools: Read, Grep, Glob, Bash(EXPLAIN:*), Bash(psql:*), Write, Edit
 ---
 

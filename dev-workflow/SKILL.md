@@ -1,6 +1,7 @@
 ---
 name: dev-workflow
-description: Use when software work is multi-step, multi-file, risky, or validation-heavy, such as feature delivery, bug fixes, refactors, integration changes, or release preparation, and a structured engineering workflow is needed.
+description: Structured controller for multi-step, risky, or validation-heavy engineering tasks.
+
 ---
 
 # Dev Workflow

@@ -1,6 +1,7 @@
 ---
 name: browser-use
-description: "Direct browser control via CDP for web interaction: automation, scraping, testing, screenshots, and site/app work."
+description: Direct browser automation, testing, and scraping via CDP.
+
 ---
 
 # Browser Use

@@ -1,6 +1,7 @@
 ---
 name: bundle
-description: Bundle and package projects for distribution. Supports frontend apps (Vite/Webpack), libraries (npm/PyPI), executables (Go/Rust binaries), and web extensions (Chrome/Firefox). Use when preparing releases, packaging for distribution, or creating deployable artifacts.
+description: Bundle and package applications, libraries, and binaries for release.
+
 allowed-tools: Read, Grep, Glob, Bash
 ---
 

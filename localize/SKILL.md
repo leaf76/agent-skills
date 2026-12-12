@@ -1,6 +1,7 @@
 ---
 name: localize
-description: Creative web content translation and localization that preserves brand voice and cultural nuances. Handles landing pages, UI microcopy, marketing copy, blog posts, and product descriptions. Use when translating web content that needs natural, engaging tone rather than literal translation.
+description: Translate and localize web copy while preserving brand voice and tone.
+
 allowed-tools: Read, Write, Edit
 ---
 

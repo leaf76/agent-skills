@@ -1,6 +1,7 @@
 ---
 name: security-audit
-description: Audit code for security vulnerabilities using repository-grounded review, attacker thinking, and targeted verification steps. Use before deploying to production, during security reviews, when reviewing PRs with security implications, or after discovering potential vulnerabilities.
+description: Audit code and dependencies for security vulnerabilities.
+
 allowed-tools: Bash(git status:*), Bash(git diff:*), Read, Grep, Glob
 ---
 

@@ -1,6 +1,7 @@
 ---
 name: hermes-chrome
-description: Drive the user's daily Chrome via Hermes Chrome (extension + local bridge :19876 + CLI). Use for real cookies/SSO, workspace tabs, capture, cookie-aware download, local URL/file safety checks, light DOM ops without hijacking the active tab. Prefer over headless when live daily Chrome is required.
+description: Drive user daily Chrome via Hermes Chrome extension and bridge.
+
 ---
 
 # Hermes Chrome (Grok skill)
@@ -31,16 +32,16 @@ description: Drive the user's daily Chrome via Hermes Chrome (extension + local 
 
 | Piece | Path |
 |-------|------|
-| CLI | `~/.hermes/scripts/hermes-chrome.sh` or repo `scripts/hermes-chrome.sh` |
-| Repo | local Hermes Chrome checkout (CLI usually under `~/.hermes/scripts/`) |
+| CLI | `~/.local/bin/hermes-chrome` or repo `scripts/hermes-chrome.sh` |
+| Repo | local Hermes Chrome checkout (installed copy: `~/.gemini/ops/hermes-chrome`) |
 | Bridge | `http://127.0.0.1:19876` |
-| Runtime | `~/.hermes/run/hermes-chrome/` |
-| Downloads | `~/.hermes/run/hermes-chrome/downloads/` |
+| Runtime | `~/.gemini/ops/run/hermes-chrome/` |
+| Downloads | `~/.gemini/ops/run/hermes-chrome/downloads/` |
 
 ## Ops loop
 
 ```bash
-CLI=~/.hermes/scripts/hermes-chrome.sh
+CLI=~/.local/bin/hermes-chrome
 
 # 1) Bridge
 $CLI bridge-status
@@ -62,7 +63,7 @@ $CLI --json ping
 $CLI check-url 'https://example.com/report.pdf'
 $CLI download 'https://example.com/report.pdf'            # direct
 $CLI download 'https://app.example/private' --cookies     # cookie jar
-$CLI analyze ~/.hermes/run/hermes-chrome/downloads/report.pdf
+$CLI analyze ~/.gemini/ops/run/hermes-chrome/downloads/report.pdf
 $CLI status
 $CLI stop   # closes Hermes workspace tabs
 ```

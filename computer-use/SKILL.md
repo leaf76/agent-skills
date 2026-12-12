@@ -1,14 +1,7 @@
 ---
 name: computer-use
-description: >
-  Drive native desktop apps via lazy-desktop-mcp (screenshot, click, type, hotkey,
-  window control, policy-bound sessions, Presence STOP/PAUSE). Use when the user
-  asks for computer use / desktop control / lazy-desktop, or when verifying a
-  native desktop shell (Tauri, PyQt, Electron frame, tray, file picker, OS
-  permission dialogs) that cannot be done via DOM/CDP. Not the default for web
-  pages, product UI debug, or SSO — prefer hermes-chrome, browser-e2e, DevTools,
-  or Playwright. Do not steal keyboard/mouse focus while the user works unless
-  the task is explicitly desktop control. Use when the user runs /computer-use.
+description: Drive native desktop applications via OS-level desktop automation.
+
 ---
 
 # Computer Use (lazy-desktop-mcp)

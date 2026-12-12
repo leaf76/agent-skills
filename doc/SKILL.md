@@ -1,6 +1,7 @@
 ---
 name: "doc"
-description: "Use when the task involves reading, creating, or editing `.docx` documents, especially when formatting or layout fidelity matters; prefer `python-docx` plus the bundled `scripts/render_docx.py` for visual checks."
+description: Read, create, and format .docx documents with visual rendering support.
+
 ---
 
 ## Routing

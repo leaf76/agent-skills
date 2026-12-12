@@ -1,6 +1,7 @@
 ---
 name: firmware-feature-writer
-description: Use when implementing, debugging, or refactoring embedded firmware features (C/C++/Rust). Focus on deterministic behavior, peripheral/register correctness, RTOS/task safety, and testability on constrained devices.
+description: Write and debug deterministic embedded firmware in C, C++, and Rust.
+
 metadata:
   short-description: Embedded firmware feature implementation workflow
 ---

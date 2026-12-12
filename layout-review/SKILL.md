@@ -1,6 +1,7 @@
 ---
 name: layout-review
-description: Review Web/App UI layout issues from existing evidence and turn them into implementation-ready fix briefs. Use when Codex needs a layout-only lane for screenshots, live UI, implemented pages, or design artifacts that show spacing, alignment, centering, overflow, wrapping, breakpoint, grid, sticky, modal, or clipping problems. Do not use for text-only planning documents, broad UX critique, or direct repo implementation; route those to `gemini-cli` or `uiux-design` as appropriate.
+description: Review UI layout, alignment, centering, and responsive issues from evidence.
+
 ---
 
 # Layout Review

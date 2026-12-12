@@ -1,6 +1,7 @@
 ---
 name: frontend-mobile-uiux-designer
-description: Design native iOS+Android product UX from brief to developer-ready UI specs. Use for mobile UX flows and IA, wireframes (prefer Pencil .pen), UI component/state specs, design tokens, and implementation notes for iOS/Android engineers.
+description: Design native iOS and Android UX flows, wireframes, and UI specs.
+
 ---
 
 ## Routing

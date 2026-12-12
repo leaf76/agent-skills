@@ -1,6 +1,7 @@
 ---
 name: api-documentation
-description: Automatically generate and maintain API documentation from code. Supports OpenAPI, AsyncAPI specifications and interactive documentation. Use when adding new endpoints, updating API contracts, or ensuring documentation consistency.
+description: Generate and maintain OpenAPI and AsyncAPI documentation from code.
+
 allowed-tools: Read, Grep, Glob, Bash(swagger-codegen:*), Bash(redocly:*), Bash(openapi-generator:*), Bash(npx swagger-jsdoc:*), Write, Edit
 ---
 

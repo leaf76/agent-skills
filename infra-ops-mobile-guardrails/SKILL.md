@@ -1,6 +1,7 @@
 ---
 name: infra-ops-mobile-guardrails
-description: Use when deployment, infrastructure, Cloudflare, object storage, logging, observability, resource permissions, production rollout, migration timing, mobile retries, or idempotency work is in scope.
+description: Guardrails for deployments, cloud infra, observability, and mobile retries.
+
 ---
 
 # Infra Ops Mobile Guardrails

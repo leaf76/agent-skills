@@ -1,6 +1,7 @@
 ---
 name: fix-lint
-description: Fix linting errors, type errors, and code style issues automatically. Use after writing code, before committing, when CI fails due to lint errors, or when type checking reports issues.
+description: Automatically fix linting, type errors, and code style issues.
+
 allowed-tools: Bash(npm run lint:*), Bash(npx eslint:*), Bash(npx tsc:*), Bash(ruff:*), Bash(mypy:*), Bash(black:*), Bash(prettier:*), Read, Edit, Glob
 ---
 

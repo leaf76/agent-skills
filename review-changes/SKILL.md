@@ -1,6 +1,7 @@
 ---
 name: review-changes
-description: Review uncommitted git changes with a security-first, performance-aware, evidence-based workflow that relies on local diff inspection and targeted scans instead of mandatory external LLM analysis. Use before committing code, during code review, or when validating changes before pushing.
+description: Review uncommitted git diffs with security-first local inspection.
+
 allowed-tools: Bash(git status:*), Bash(git diff:*), Bash(git log:*), Read, Grep, Glob
 ---
 

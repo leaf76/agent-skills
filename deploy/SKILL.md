@@ -1,6 +1,7 @@
 ---
 name: deploy
-description: Decide how a project should be deployed before executing anything. Use when Codex needs to deploy, release, publish, ship, determine whether a repo deploys via GitHub Actions or direct tooling, or review current changes before commit/push and deployment.
+description: Review changes and determine safe deployment procedures before shipping.
+
 allowed-tools: Read, Grep, Glob, Bash
 ---
 

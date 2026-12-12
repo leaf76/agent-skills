@@ -1,6 +1,7 @@
 ---
 name: deep-init
-description: Inspect a repository and plan or draft a project-specific AGENTS.md using evidence from manifests, commands, CI files, architecture hints, and existing guidance docs. Use when bootstrapping agent instructions for a new project, refreshing stale AGENTS.md rules after repo changes, or when a user wants repo-grounded working rules instead of a generic template.
+description: Inspect repository and draft project-grounded AGENTS.md rules.
+
 ---
 
 # Deep Init

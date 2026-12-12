@@ -1,6 +1,7 @@
 ---
 name: qa-tester
-description: Comprehensive QA testing for code, features, or systems. Identifies edge cases, designs test cases, performs exploratory testing, and validates business logic. Includes web testing with Chrome DevTools and Playwright for E2E validation. Use after implementing features, before releases, when validating complex business logic, or when thorough quality assurance is needed.
+description: Comprehensive QA testing, test case design, and E2E validation.
+
 allowed-tools: Read, Grep, Glob, Bash(pytest:*), Bash(npm test:*), Bash(npx vitest:*), Bash(npx playwright:*), Bash(npx cypress:*), mcp1_*, mcp5_*, Write, Edit
 ---
 

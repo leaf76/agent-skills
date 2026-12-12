@@ -1,6 +1,7 @@
 ---
 name: frontend-ui-guardrails
-description: Use when frontend, UI, browser automation, live UI, screenshot, snapshot, responsive layout, accessibility, modal, form, navigation, or user-facing state work is in scope.
+description: Guardrails for frontend UI, responsive layouts, accessibility, and forms.
+
 ---
 
 # Frontend UI Guardrails

@@ -1,6 +1,7 @@
 ---
 name: chrome-devtools-test
-description: Use the Chrome DevTools MCP tools to do lightweight E2E checks, capture console/network issues, and gather performance traces. Use when asked to “test in browser”, “verify UI”, or “debug in DevTools”.
+description: E2E browser verification, console/network inspection, and trace capture.
+
 ---
 
 # Chrome DevTools MCP Testing

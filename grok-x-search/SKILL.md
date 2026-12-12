@@ -1,6 +1,7 @@
 ---
 name: grok-x-search
-description: Use local Grok Build CLI (headless) or xAI Responses API x_search to fetch live X/Twitter posts, threads, handle timelines, and social sentiment. Use when the user asks about X/Twitter, @handles, recent posts, viral threads, or Grok X search; prefer this over Brave for X-native questions.
+description: Search live X/Twitter posts, threads, and timelines via Grok CLI.
+
 ---
 
 # Grok X Search

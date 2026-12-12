@@ -1,6 +1,7 @@
 ---
 name: "source-command-collab-start"
-description: "Start session collaboration for non-trivial or multi-session work (not pure Q&A)"
+description: Start session collaboration for multi-session work.
+
 ---
 
 # source-command-collab-start

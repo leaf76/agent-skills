@@ -1,6 +1,7 @@
 ---
 name: parallel-dev
-description: Parallel development workflow using Git worktrees to run multiple Codex sessions without conflicts. Use when user mentions "parallel", "concurrent", "multiple sessions", "avoid conflicts", or wants to work on multiple features simultaneously.
+description: Manage parallel Codex/Claude sessions using Git worktrees.
+
 ---
 
 # Parallel Development Skill

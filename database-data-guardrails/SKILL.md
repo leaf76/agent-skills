@@ -1,6 +1,7 @@
 ---
 name: database-data-guardrails
-description: Use when database, SQL, ORM, query builder, migration, transaction, cache, index, EXPLAIN, backfill, data repair, data integrity, or shared data access work is in scope.
+description: Guardrails for database queries, migrations, transactions, and indexing.
+
 ---
 
 # Database Data Guardrails

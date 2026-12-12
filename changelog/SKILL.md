@@ -1,6 +1,7 @@
 ---
 name: changelog
-description: Generate changelog from git commits. Supports version releases and date ranges. Use when preparing releases, documenting changes, or reviewing commit history for documentation purposes.
+description: Generate structured changelogs from git commit history.
+
 allowed-tools: Bash(git log:*), Bash(git tag:*), Bash(git diff:*)
 ---
 

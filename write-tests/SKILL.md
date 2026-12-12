@@ -1,6 +1,7 @@
 ---
 name: write-tests
-description: Design and implement deterministic unit, integration, and E2E tests using TDD-first reasoning grounded in the target code and existing test patterns. Use when implementing new features, adding test coverage, validating bug fixes, or preparing for releases.
+description: Design and write deterministic unit, integration, and E2E tests.
+
 allowed-tools: Read, Grep, Glob, Bash(pytest:*), Bash(npm test:*), Bash(npx vitest:*), Write, Edit
 ---
 

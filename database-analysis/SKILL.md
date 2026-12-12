@@ -1,6 +1,7 @@
 ---
 name: database-analysis
-description: Analyze relational database artifacts such as DDL, migrations, ORM models, SQL queries, EXPLAIN plans, and sample result sets. Use when Codex needs cross-database, read-only review of schema design, query behavior, indexing, migration safety, data integrity risk, or evidence-driven next checks without defaulting to live production access.
+description: Read-only analysis of schemas, migrations, queries, and EXPLAIN plans.
+
 ---
 
 # Database Analysis

@@ -1,6 +1,7 @@
 ---
 name: debug-memory-leak
-description: Debug memory leaks in the application
+description: Diagnose and resolve memory leaks in JavaScript and Node.js applications.
+
 ---
 
 # Debug Memory Leak Workflow

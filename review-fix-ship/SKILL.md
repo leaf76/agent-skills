@@ -1,13 +1,7 @@
 ---
 name: review-fix-ship
-description: >-
-  Coordinate end-to-end repository delivery: inspect local changes, review and
-  repair actionable issues, verify the result, then commit, push, open a PR,
-  and deploy through the project-approved release path. Use when the user
-  explicitly wants one guarded flow such as review-and-ship, fix-and-deploy,
-  take the current diff to release, or move a branch through validation and
-  deployment. Stop and ask before unapproved production deploys, unclear
-  environments, risky release actions, or missing acceptance criteria.
+description: Inspect changes, fix issues, verify, commit, push, and deploy.
+
 ---
 
 # Review Fix Ship

@@ -1,6 +1,7 @@
 ---
 name: security-scan
-description: Comprehensive security scanning and vulnerability assessment for code, dependencies, and infrastructure. Includes SAST, DAST, dependency scanning, and security hardening recommendations. Use before deployments, after major changes, or for regular security audits.
+description: Run SAST, DAST, and dependency security scans.
+
 allowed-tools: Read, Grep, Glob, Bash(snyk:*), Bash(semgrep:*), Bash(bandit:*), Bash(safety:*), Bash(auditwheel:*), Bash(trivy:*), Write, Edit
 ---
 

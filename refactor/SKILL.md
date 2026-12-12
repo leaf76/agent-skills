@@ -1,6 +1,7 @@
 ---
 name: refactor
-description: Refactor existing code to reduce coupling, split monolithic structures, improve architecture, and apply design patterns. Use when code has grown too large, has circular dependencies, violates SOLID principles, or needs architectural improvements.
+description: Refactor code to improve architecture, modularity, and maintainability.
+
 allowed-tools: Read, Grep, Glob, Write, Edit, Bash(git diff:*)
 ---
 

@@ -1,6 +1,7 @@
 ---
 name: plan-mode
-description: Create a comprehensive project plan grounded in repository inspection, architecture mapping, dependency review, and risk analysis. Use this workflow when starting a new project or when significant changes are planned.
+description: Create grounded project architecture and implementation plans.
+
 allowed-tools: Read, Grep, Glob, Write, Edit
 ---
 
