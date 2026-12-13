@@ -33,6 +33,13 @@ This is a domain-specific expansion of the project's `AGENTS.md` (or equivalent 
 - Cover loading, empty, error, disabled, and success states when they exist.
 - For layout review output, clearly separate evidence from static screenshots and evidence that still requires browser validation.
 
+## Admin, Feature-Flag & Settings Panels
+
+- Partition controls by operational intent rather than raw backend JSON shape: separate (a) long-term `100%` / `ON` feature rollouts, (b) cost-sensitive sampling, audit, or rate-limit knobs (display recommended safe range badges and cost hints; never include in bulk "Set All 100%" / "Enable All" actions), and (c) legacy/deprecated/retired compatibility keys (collapsed `<details>` by default, auto-expanded only when non-zero, dirty, invalid, or matched by search).
+- Scope every bulk action button to an explicit allowlist of homogeneous safe keys—never sweep by key-name regex (e.g. `*_pct`), and preserve unknown future backend keys untouched outside bulk mutations.
+- Hide or clearly scope bulk buttons while search or `dirtyOnly` filters narrow the visible list so operators cannot misread the blast radius.
+- Localize every exposed key and enum mode (no leaked raw identifiers in default view), and prefix confirmation-dialog diffs by category so cross-category or cost-sensitive edits stand out immediately.
+
 ## Common Mistakes
 
 - Do not treat a desktop screenshot as proof that mobile works.
